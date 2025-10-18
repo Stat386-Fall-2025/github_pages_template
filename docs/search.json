@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Write a brief introduction about yourself here. Include:\n\nI’m a highly motivated and versatile statistics student at Brigham Young University, where I am pursuing a Bachelor’s degree in Statistics and Data Analytics with Minors in Mathematics and French.\nI have built a strong academic foundation, with coursework in Bayesian Statistics, Tableau, SQL, Linux, and AWS.\nGaining hands-on experience through my role in the BYU Men’s Basketball Internship, where I work on statistical projects analyzing player performance and scouting.\nAlso involved in leadership roles, serving as President of the BYU Statistics Academic Association and as Financial Officer for the BYU Sports Analytics Club.\nFluent in French and proficient in R and Python, and I combine my analytical skills with strong communication, honed through teaching French and leading volunteer teams during my missionary service in France.\nMy adaptability, leadership, and teamwork skills make me an asset in both acade and professional environments."
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About Me",
+    "section": "",
+    "text": "Write a brief introduction about yourself here. Include:\n\nI’m a highly motivated and versatile statistics student at Brigham Young University, where I am pursuing a Bachelor’s degree in Statistics and Data Analytics with Minors in Mathematics and French.\nI have built a strong academic foundation, with coursework in Bayesian Statistics, Tableau, SQL, Linux, and AWS.\nGaining hands-on experience through my role in the BYU Men’s Basketball Internship, where I work on statistical projects analyzing player performance and scouting.\nAlso involved in leadership roles, serving as President of the BYU Statistics Academic Association and as Financial Officer for the BYU Sports Analytics Club.\nFluent in French and proficient in R and Python, and I combine my analytical skills with strong communication, honed through teaching French and leading volunteer teams during my missionary service in France.\nMy adaptability, leadership, and teamwork skills make me an asset in both acade and professional environments."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nApplied Statistics and Data Analytics - Brigham Young University, (Expected Graduation: April 2026)\nRelevant Coursework: Statistics, Data Analysis, Programming, Bayesian Theory, Sports Analytics, etc."
+  },
+  {
+    "objectID": "about.html#skills-interests",
+    "href": "about.html#skills-interests",
+    "title": "About Me",
+    "section": "Skills & Interests",
+    "text": "Skills & Interests\n\nTechnical Skills\n\nProgramming: R, Python\nData Analysis: Pandas, NumPy\nVisualization: Matplotlib, Tableau\nMachine Learning: Scikit-learn\nTools: Jupyter Notebooks, Git/GitHub\n\n\n\nAreas of Interest\n\n[I am very interested in Sports Analytics, as well as general industry applications of data analysis.]\n[I would love to get more experience in business analytics, statistical research, and even the teaching of statistics.]"
+  },
+  {
+    "objectID": "about.html#goals",
+    "href": "about.html#goals",
+    "title": "About Me",
+    "section": "Goals",
+    "text": "Goals\nDescribe what you hope to achieve through your data science journey:\n\nHoping to obtain a Masters of Statistics, followed by industry work\nGoal of eventually linking my passion for sports with data analysis"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About Me",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: walterjvogelmann@gmail.com\nGitHub: https://github.com/waltervogelmann\nLinkedIn: www.linkedin.com/in/wvogelmann\n\n\nThis portfolio showcases my learning progress and projects completed during my data science studies."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Welcome to My Data Science Portfolio",
@@ -26,97 +68,5 @@
     "title": "Welcome to My Data Science Portfolio",
     "section": "",
     "text": "Learn how I explore datasets to find interesting patterns and answer questions.\n\n\n\nSee how I gather data from different sources and prepare it for analysis.\n\n\n\nSee how I tackle a data science project beginning to end.\n\n\n\nThanks for visiting! Feel free to explore my projects and see what I’m learning."
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects Overview",
-    "section": "",
-    "text": "Description: Pick a dataset and explore it to discover insights and answer questions.\n\n\n\nDescription: Find an interesting data source, collect the data, and prepare it for analysis.\n\n\n\nDescription: A comprehensive project that shows off my data science skills.",
-    "crumbs": [
-      "Projects Overview"
-    ]
-  },
-  {
-    "objectID": "projects/index.html#all-projects",
-    "href": "projects/index.html#all-projects",
-    "title": "Projects Overview",
-    "section": "",
-    "text": "Description: Pick a dataset and explore it to discover insights and answer questions.\n\n\n\nDescription: Find an interesting data source, collect the data, and prepare it for analysis.\n\n\n\nDescription: A comprehensive project that shows off my data science skills.",
-    "crumbs": [
-      "Projects Overview"
-    ]
-  },
-  {
-    "objectID": "projects/eda.html",
-    "href": "projects/eda.html",
-    "title": "EDA Project",
-    "section": "",
-    "text": "This is coming down the pipeline. Check again later.",
-    "crumbs": [
-      "EDA Project"
-    ]
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "Write a brief introduction about yourself here. Include:\n\nYour academic background\nYour interest in data science\nYour career goals\nAny relevant experience or projects"
-  },
-  {
-    "objectID": "about.html#background",
-    "href": "about.html#background",
-    "title": "About Me",
-    "section": "",
-    "text": "Write a brief introduction about yourself here. Include:\n\nYour academic background\nYour interest in data science\nYour career goals\nAny relevant experience or projects"
-  },
-  {
-    "objectID": "about.html#education",
-    "href": "about.html#education",
-    "title": "About Me",
-    "section": "Education",
-    "text": "Education\n\n[Your Degree] - [University Name], [Year]\nRelevant Coursework: Statistics, Data Analysis, Programming, etc."
-  },
-  {
-    "objectID": "about.html#skills-interests",
-    "href": "about.html#skills-interests",
-    "title": "About Me",
-    "section": "Skills & Interests",
-    "text": "Skills & Interests\n\nTechnical Skills\n\nProgramming: Python\nData Analysis: Pandas, NumPy\nVisualization: Matplotlib, Seaborn\nMachine Learning: Scikit-learn\nTools: Jupyter Notebooks, Git/GitHub\n\n\n\nAreas of Interest\n\n[Your specific interests, e.g., environmental data, healthcare analytics, finance, etc.]\n[Other areas you’re curious about]"
-  },
-  {
-    "objectID": "about.html#goals",
-    "href": "about.html#goals",
-    "title": "About Me",
-    "section": "Goals",
-    "text": "Goals\nDescribe what you hope to achieve through your data science journey:\n\nShort-term learning objectives\nLong-term career aspirations\nTypes of problems you want to solve"
-  },
-  {
-    "objectID": "about.html#contact",
-    "href": "about.html#contact",
-    "title": "About Me",
-    "section": "Contact",
-    "text": "Contact\n\nEmail: your.email@example.com\nGitHub: github.com/your-username\nLinkedIn: linkedin.com/in/your-profile\n\n\nThis portfolio showcases my learning progress and projects completed during my data science studies."
-  },
-  {
-    "objectID": "projects/data-acquisition.html",
-    "href": "projects/data-acquisition.html",
-    "title": "Data Acquisition Project",
-    "section": "",
-    "text": "This is coming down the pipeline. Check again later.",
-    "crumbs": [
-      "Data Acquisition Project"
-    ]
-  },
-  {
-    "objectID": "projects/final-project.html",
-    "href": "projects/final-project.html",
-    "title": "Final Project",
-    "section": "",
-    "text": "This is coming down the pipeline. Check again later.",
-    "crumbs": [
-      "Final Project"
-    ]
   }
 ]

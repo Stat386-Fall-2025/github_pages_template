@@ -1,9 +1,13 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - src/projects/*
+    - index.md
+    - about.md
 
 website:
-  title: "Your Name - Data Science Portfolio"
+  title: "Walter Vogelmann - Data Science Portfolio"
   description: "A showcase of my data science projects and learning journey"
   
   navbar:
@@ -26,9 +30,9 @@ website:
             href: projects/final-project.qmd
     right:
       - icon: github
-        href: https://github.com/your-username
+        href: https://github.com/waltervogelmann
       - icon: linkedin
-        href: https://linkedin.com/in/your-profile
+        href: https://www.linkedin.com/in/wvogelmann/
 
   sidebar:
     - title: "Projects"
